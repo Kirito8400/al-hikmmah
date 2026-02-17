@@ -23,6 +23,12 @@ export interface Student {
   status: 'Active' | 'Inactive';
   guardianName: string;
   feesPaid: boolean;
+  // Extended details
+  email?: string;
+  phone?: string;
+  dob?: string;
+  address?: string;
+  joiningDate?: string;
 }
 
 export interface Announcement {

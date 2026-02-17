@@ -4,11 +4,81 @@ import { BookOpen, Users, GraduationCap, Calendar, DollarSign, Award } from 'luc
 export const INSTITUTION_NAME = "Al-Hikmah Institute";
 
 export const MOCK_STUDENTS: Student[] = [
-  { id: '1', enrollmentId: 'AH-2024-001', name: 'Yusuf Ahmed', grade: 'Hifz - Year 2', attendance: 98, status: 'Active', guardianName: 'Ahmed Ali', feesPaid: true },
-  { id: '2', enrollmentId: 'AH-2024-002', name: 'Ibrahim Khalil', grade: 'Arabic Lit', attendance: 85, status: 'Active', guardianName: 'Khalil Omar', feesPaid: false },
-  { id: '3', enrollmentId: 'AH-2024-003', name: 'Sarah Malik', grade: 'Islamic Studies', attendance: 92, status: 'Active', guardianName: 'Malik Noor', feesPaid: true },
-  { id: '4', enrollmentId: 'AH-2024-004', name: 'Omar Farooq', grade: 'Hifz - Year 1', attendance: 78, status: 'Inactive', guardianName: 'Farooq Hassan', feesPaid: true },
-  { id: '5', enrollmentId: 'AH-2024-005', name: 'Fatima Zahra', grade: 'Theology', attendance: 95, status: 'Active', guardianName: 'Ali Hassan', feesPaid: true },
+  { 
+    id: '1', 
+    enrollmentId: 'AH-2024-001', 
+    name: 'Yusuf Ahmed', 
+    grade: 'Hifz - Year 2', 
+    attendance: 98, 
+    status: 'Active', 
+    guardianName: 'Ahmed Ali', 
+    feesPaid: true,
+    email: 'yusuf.ahmed@student.alhikmah.edu',
+    phone: '+1 (555) 123-4567',
+    dob: '2012-05-15',
+    address: '45 Palm Street, West District',
+    joiningDate: '2022-08-20'
+  },
+  { 
+    id: '2', 
+    enrollmentId: 'AH-2024-002', 
+    name: 'Ibrahim Khalil', 
+    grade: 'Arabic Lit', 
+    attendance: 85, 
+    status: 'Active', 
+    guardianName: 'Khalil Omar', 
+    feesPaid: false,
+    email: 'ibrahim.k@student.alhikmah.edu',
+    phone: '+1 (555) 234-5678',
+    dob: '2010-03-22',
+    address: '12 Oak Avenue, North District',
+    joiningDate: '2023-01-10'
+  },
+  { 
+    id: '3', 
+    enrollmentId: 'AH-2024-003', 
+    name: 'Sarah Malik', 
+    grade: 'Islamic Studies', 
+    attendance: 92, 
+    status: 'Active', 
+    guardianName: 'Malik Noor', 
+    feesPaid: true,
+    email: 'sarah.m@student.alhikmah.edu',
+    phone: '+1 (555) 345-6789',
+    dob: '2011-11-05',
+    address: '89 Pine Lane, East District',
+    joiningDate: '2022-08-20'
+  },
+  { 
+    id: '4', 
+    enrollmentId: 'AH-2024-004', 
+    name: 'Omar Farooq', 
+    grade: 'Hifz - Year 1', 
+    attendance: 78, 
+    status: 'Inactive', 
+    guardianName: 'Farooq Hassan', 
+    feesPaid: true,
+    email: 'omar.f@student.alhikmah.edu',
+    phone: '+1 (555) 456-7890',
+    dob: '2013-07-30',
+    address: '67 Maple Drive, South District',
+    joiningDate: '2023-08-15'
+  },
+  { 
+    id: '5', 
+    enrollmentId: 'AH-2024-005', 
+    name: 'Fatima Zahra', 
+    grade: 'Theology', 
+    attendance: 95, 
+    status: 'Active', 
+    guardianName: 'Ali Hassan', 
+    feesPaid: true,
+    email: 'fatima.z@student.alhikmah.edu',
+    phone: '+1 (555) 567-8901',
+    dob: '2009-09-12',
+    address: '23 Birch Road, Central District',
+    joiningDate: '2021-08-20'
+  },
 ];
 
 export const MOCK_ANNOUNCEMENTS: Announcement[] = [

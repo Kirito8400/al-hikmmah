@@ -8,6 +8,7 @@ import { Courses } from './pages/Courses';
 import { Contact } from './pages/Contact';
 import { AdminDashboard } from './pages/admin/Dashboard';
 import { StudentList } from './pages/admin/Students';
+import { StudentDetails } from './pages/admin/StudentDetails';
 import { FacultyManagement } from './pages/admin/Faculty';
 import { CourseManagement } from './pages/admin/CourseManagement';
 import { Finance } from './pages/admin/Finance';
@@ -36,6 +37,7 @@ const App: React.FC = () => {
         {/* Admin Routes */}
         <Route path="/admin" element={<AdminDashboard />} />
         <Route path="/admin/students" element={<StudentList />} />
+        <Route path="/admin/students/:id" element={<StudentDetails />} />
         <Route path="/admin/faculty" element={<FacultyManagement />} />
         <Route path="/admin/courses" element={<CourseManagement />} />
         <Route path="/admin/finance" element={<Finance />} />
