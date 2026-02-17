@@ -8,16 +8,18 @@ import { Courses } from './pages/Courses';
 import { Contact } from './pages/Contact';
 import { AdminDashboard } from './pages/admin/Dashboard';
 import { StudentList } from './pages/admin/Students';
-
-// Placeholder for other pages
-const Placeholder = ({ title }: { title: string }) => (
-  <div className="min-h-screen flex items-center justify-center bg-slate-50">
-    <div className="text-center">
-      <h1 className="font-serif text-4xl text-brand-900 mb-4">{title}</h1>
-      <p className="text-slate-500">This page is under construction.</p>
-    </div>
-  </div>
-);
+import { FacultyManagement } from './pages/admin/Faculty';
+import { CourseManagement } from './pages/admin/CourseManagement';
+import { Finance } from './pages/admin/Finance';
+import { Settings } from './pages/admin/Settings';
+import { TeacherDashboard } from './pages/teacher/Dashboard';
+import { TeacherClasses } from './pages/teacher/Classes';
+import { TeacherAttendance } from './pages/teacher/Attendance';
+import { TeacherGrading } from './pages/teacher/Grading';
+import { StudentDashboard } from './pages/student/Dashboard';
+import { StudentCourses } from './pages/student/Courses';
+import { StudentResults } from './pages/student/Results';
+import { StudentFees } from './pages/student/Fees';
 
 const App: React.FC = () => {
   return (
@@ -34,14 +36,22 @@ const App: React.FC = () => {
         {/* Admin Routes */}
         <Route path="/admin" element={<AdminDashboard />} />
         <Route path="/admin/students" element={<StudentList />} />
-        <Route path="/admin/faculty" element={<Placeholder title="Faculty Management" />} />
-        <Route path="/admin/finance" element={<Placeholder title="Finance" />} />
+        <Route path="/admin/faculty" element={<FacultyManagement />} />
+        <Route path="/admin/courses" element={<CourseManagement />} />
+        <Route path="/admin/finance" element={<Finance />} />
+        <Route path="/admin/settings" element={<Settings />} />
         
-        {/* Teacher Routes (Redirects to placeholder for demo) */}
-        <Route path="/teacher" element={<Placeholder title="Teacher Portal" />} />
+        {/* Teacher Routes */}
+        <Route path="/teacher" element={<TeacherDashboard />} />
+        <Route path="/teacher/classes" element={<TeacherClasses />} />
+        <Route path="/teacher/attendance" element={<TeacherAttendance />} />
+        <Route path="/teacher/grades" element={<TeacherGrading />} />
 
-        {/* Student Routes (Redirects to placeholder for demo) */}
-        <Route path="/student" element={<Placeholder title="Student Portal" />} />
+        {/* Student Routes */}
+        <Route path="/student" element={<StudentDashboard />} />
+        <Route path="/student/courses" element={<StudentCourses />} />
+        <Route path="/student/results" element={<StudentResults />} />
+        <Route path="/student/fees" element={<StudentFees />} />
 
         {/* Fallback */}
         <Route path="*" element={<Navigate to="/" replace />} />

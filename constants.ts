@@ -21,6 +21,24 @@ export const MOCK_COURSES: Course[] = [
   { id: '1', title: 'Advanced Tajweed', instructor: 'Sheikh Abdullah', schedule: 'Mon/Wed 10:00 AM', studentsCount: 24 },
   { id: '2', title: 'Fiqh of Transactions', instructor: 'Dr. Rahman', schedule: 'Tue/Thu 02:00 PM', studentsCount: 45 },
   { id: '3', title: 'Classical Arabic I', instructor: 'Ustadh Bilal', schedule: 'Sun 09:00 AM', studentsCount: 30 },
+  { id: '4', title: 'Seerah of the Prophet', instructor: 'Ustadha Maryam', schedule: 'Sat 11:00 AM', studentsCount: 60 },
+  { id: '5', title: 'Hadith Methodology', instructor: 'Dr. Ibrahim', schedule: 'Mon/Wed 1:00 PM', studentsCount: 18 },
+];
+
+export const MOCK_FACULTY = [
+  { id: '1', name: 'Sheikh Abdullah Omar', department: 'Quranic Sciences', role: 'Head of Department', email: 'abdullah.o@alhikmah.edu', status: 'Active' },
+  { id: '2', name: 'Dr. Rahman Ali', department: 'Islamic Jurisprudence', role: 'Senior Lecturer', email: 'rahman.a@alhikmah.edu', status: 'Active' },
+  { id: '3', name: 'Ustadha Maryam Khan', department: 'History & Seerah', role: 'Lecturer', email: 'maryam.k@alhikmah.edu', status: 'On Leave' },
+  { id: '4', name: 'Ustadh Bilal Ahmed', department: 'Arabic Language', role: 'Lecturer', email: 'bilal.a@alhikmah.edu', status: 'Active' },
+  { id: '5', name: 'Dr. Fatima Syed', department: 'Theology', role: 'Visiting Professor', email: 'fatima.s@alhikmah.edu', status: 'Active' },
+];
+
+export const MOCK_FINANCE = [
+  { id: 'INV-001', student: 'Yusuf Ahmed', type: 'Tuition Fee - Term 1', amount: 1500, date: '2024-03-01', status: 'Paid' },
+  { id: 'INV-002', student: 'Ibrahim Khalil', type: 'Tuition Fee - Term 1', amount: 1500, date: '2024-03-02', status: 'Pending' },
+  { id: 'INV-003', student: 'Sarah Malik', type: 'Library Fine', amount: 25, date: '2024-03-05', status: 'Paid' },
+  { id: 'INV-004', student: 'Omar Farooq', type: 'Exam Fee', amount: 100, date: '2024-03-10', status: 'Pending' },
+  { id: 'INV-005', student: 'Fatima Zahra', type: 'Tuition Fee - Term 1', amount: 1500, date: '2024-03-12', status: 'Paid' },
 ];
 
 export const DASHBOARD_STATS = [
@@ -28,4 +46,17 @@ export const DASHBOARD_STATS = [
   { label: 'Active Faculty', value: '64', icon: GraduationCap, change: '+4%', trend: 'up' },
   { label: 'Courses Active', value: '28', icon: BookOpen, change: '0%', trend: 'neutral' },
   { label: 'Monthly Revenue', value: '$124k', icon: DollarSign, change: '+8%', trend: 'up' },
+];
+
+export const MOCK_SCHEDULE = [
+  { id: 1, subject: 'Advanced Tajweed', time: '09:00 AM - 10:30 AM', room: 'Hall A', type: 'Lecture' },
+  { id: 2, subject: 'Fiqh of Worship', time: '11:00 AM - 12:30 PM', room: 'Room 304', type: 'Seminar' },
+  { id: 3, subject: 'Arabic Grammar', time: '02:00 PM - 03:30 PM', room: 'Hall B', type: 'Lecture' },
+];
+
+export const MOCK_GRADES = [
+  { id: 1, subject: 'Advanced Tajweed', score: 95, grade: 'A', remarks: 'Excellent recitation' },
+  { id: 2, subject: 'Fiqh of Worship', score: 88, grade: 'A-', remarks: 'Good understanding of concepts' },
+  { id: 3, subject: 'Arabic Grammar', score: 92, grade: 'A', remarks: 'Strong vocabulary usage' },
+  { id: 4, subject: 'Islamic History', score: 85, grade: 'B+', remarks: 'Well structured essays' },
 ];
