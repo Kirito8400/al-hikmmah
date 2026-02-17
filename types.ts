@@ -1,0 +1,49 @@
+export enum UserRole {
+  ADMIN = 'ADMIN',
+  TEACHER = 'TEACHER',
+  STUDENT = 'STUDENT',
+  PARENT = 'PARENT',
+  GUEST = 'GUEST'
+}
+
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+  role: UserRole;
+  avatar?: string;
+}
+
+export interface Student {
+  id: string;
+  enrollmentId: string;
+  name: string;
+  grade: string;
+  attendance: number; // percentage
+  status: 'Active' | 'Inactive';
+  guardianName: string;
+  feesPaid: boolean;
+}
+
+export interface Announcement {
+  id: string;
+  title: string;
+  date: string;
+  category: 'Academic' | 'Event' | 'Administrative';
+  content: string;
+}
+
+export interface StatMetric {
+  label: string;
+  value: string | number;
+  change?: string;
+  trend?: 'up' | 'down' | 'neutral';
+}
+
+export interface Course {
+  id: string;
+  title: string;
+  instructor: string;
+  schedule: string;
+  studentsCount: number;
+}
