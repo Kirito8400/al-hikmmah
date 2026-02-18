@@ -221,21 +221,21 @@
    - Need daily/weekly attendance calendar
    - Absence reason tracking
    - Late arrival tracking
-4. **Document Management**:
+4. **Document Management**: (will do later)
    - Report card download is non-functional
    - Need PDF generation
    - Store previous report cards
    - Certificates storage
-5. **Communication Tab**:
+5. **Communication Tab**: (Will do later)
    - Email history with student/guardian
    - SMS logs
    - Meeting notes
    - Phone call records
-6. **Behavioral Records**:
+6. **Behavioral Records**: (will do later)
    - Disciplinary actions
    - Awards and achievements
    - Teacher remarks
-7. **Medical Information**:
+7. **Medical Information**: (will do later)
    - Allergies
    - Emergency contacts
    - Medical conditions
@@ -432,7 +432,7 @@
    - Excel export
    - Date range selection
    - Custom report builder
-3. **Payment Processing**:
+3. **Payment Processing**: (will do later)
    - Online payment gateway integration
    - Payment method tracking (Cash, Card, Bank Transfer)
    - Receipt generation
@@ -441,13 +441,13 @@
    - Record expenses (Salaries, Utilities, Maintenance)
    - Expense categories
    - Approval workflow
-5. **Financial Reports**:
+5. **Financial Reports**: (will do later)
    - Profit & Loss statement
    - Balance sheet
    - Cash flow report
    - Tax reports
    - Budget vs Actual
-6. **Recurring Invoices**:
+6. **Recurring Invoices**: (will do later)
    - Auto-generate monthly tuition invoices
    - Payment reminders
    - Late fee calculation
@@ -456,11 +456,11 @@
    - Filter by status
    - Filter by student/class
    - Amount ranges
-8. **Refund Management**:
+8. **Refund Management**: (will do later)
    - Process refunds
    - Refund approval workflow
    - Track refund history
-9. **Integration**:
+9. **Integration**: (will do later)
    - Accounting software integration (QuickBooks, Xero)
    - Bank reconciliation
 10. **Transaction Details**:
